@@ -1,6 +1,6 @@
 ## 1. Environment
 
-- Python 3.14.10
+- Python 3.14.11
 - pip 26.3
 
 ## 2. Install Libraries via requirements.txt
@@ -26,7 +26,7 @@ Provide the specific year you would like to create working report templates for(
 ```command
 $ invoke
 ============================= test session starts ==============================
-platform linux -- Python 3.14.10, pytest-9.0.3, pluggy-1.6.0
+platform linux -- Python 3.14.11, pytest-9.0.3, pluggy-1.6.0
 rootdir: template-creators/python
 configfile: pyproject.toml
 collected 8 items
